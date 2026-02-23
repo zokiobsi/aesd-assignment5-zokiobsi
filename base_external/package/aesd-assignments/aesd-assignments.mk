@@ -15,11 +15,11 @@ AESD_ASSIGNMENTS_SITE_METHOD = git
 AESD_ASSIGNMENTS_GIT_SUBMODULES = YES
 
 #For testing - uses local directory for build
-#AESD_ASSIGNMENTS_OVERRIDE_SRCDIR=/home/jrozoki/Desktop/ecea5307/assignment3
+AESD_ASSIGNMENTS_OVERRIDE_SRCDIR=/home/jrozoki/Desktop/ecea5307/assignment3
 
 #Added this to make sure the assignment 3 makefile works correctly
-CROSS_COMPILE := $(TARGET_CROSS)
-export CROSS_COMPILE
+#CROSS_COMPILE := $(TARGET_CROSS)
+#export CROSS_COMPILE
 
 define AESD_ASSIGNMENTS_BUILD_CMDS
 	$(MAKE) $(TARGET_CONFIGURE_OPTS) -C $(@D)/finder-app all
