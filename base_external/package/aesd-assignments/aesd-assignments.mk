@@ -6,7 +6,7 @@
 ##############################################################
 
 #TODO: Fill up the contents below in order to reference your assignment 3 git contents
-AESD_ASSIGNMENTS_VERSION = 27e49a2eb4dd5fa0397fde183448b69b6201b78c
+AESD_ASSIGNMENTS_VERSION = 0bb248dea01060623a91c4e361c70e4c8f1c01f6
 # Note: Be sure to reference the *ssh* repository URL here (not https) to work properly
 # with ssh keys and the automated build/test system.
 # Your site should start with git@github.com:
@@ -15,7 +15,7 @@ AESD_ASSIGNMENTS_SITE_METHOD = git
 AESD_ASSIGNMENTS_GIT_SUBMODULES = YES
 
 #For testing - uses local directory for build
-AESD_ASSIGNMENTS_OVERRIDE_SRCDIR=/home/jrozoki/Desktop/ecea5307/assignment3
+#AESD_ASSIGNMENTS_OVERRIDE_SRCDIR=/home/jrozoki/Desktop/ecea5307/assignment3
 
 define AESD_ASSIGNMENTS_BUILD_CMDS
 	$(MAKE) $(TARGET_CONFIGURE_OPTS) -C $(@D)/finder-app all
